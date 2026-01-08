@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "411992953806",
+    "project_id": "note-fires",
+    "storage_bucket": "note-fires.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:411992953806:android:1d9f3a7e1d6f470851519f",
+        "android_client_info": {
+          "package_name": "com.example.note_fire"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjpuGpfgkR5zL22LfrpAP9vmxss25nINo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
